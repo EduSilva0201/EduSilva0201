@@ -28,11 +28,14 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e tenho **5 anos de 
 
 | Projeto | O que você encontra |
 | --- | --- |
-| 📸 [LM SportsFoto](https://github.com/EduSilva0201/lm-sportsfoto) | Portfólio de fotografia esportiva com catálogo de eventos, filtros e painel administrativo. Backend local em Node.js e SQLite, com uma versão separada para Cloudflare Workers, D1 e R2. |
-| 🛍️ [Mascavo Fitwear](https://github.com/EduSilva0201/mascavo-fitwear) | Vitrine de moda fitness com variações, sacola e autenticação. Backend local em Cloudflare Workers e D1. O checkout está em desenvolvimento. |
-| 📚 [Estudaí](https://github.com/EduSilva0201/controle-tarefas-estudo) | Organizador de tarefas de estudo com filtros por disciplina, acompanhamento de progresso e salvamento no navegador. |
-| 🧳 [Viajô](https://github.com/EduSilva0201/viajo-2) | Página acadêmica de turismo com galeria de destinos, mapa e formulário demonstrativo em HTML e CSS. |
-| 🎃 [WICKED](https://github.com/EduSilva0201/wicked-halloween-bootstrap) | Site acadêmico de Halloween com carrossel, acordeão, menu lateral e modal feitos com Bootstrap. |
+| [📸 LM SportsFoto](https://github.com/EduSilva0201/lm-sportsfoto) | Site de fotografia esportiva com catálogo filtrável e painel para gerenciar eventos. Backend local em Node.js e SQLite, com uma versão separada para Cloudflare Workers, D1 e R2. |
+| [🛍️ Mascavo Fitwear](https://github.com/EduSilva0201/mascavo-fitwear) | Loja virtual de moda fitness com variantes, sacola e painel administrativo. O backend local usa Cloudflare Workers e D1, com pagamentos e fretes em ambiente de testes. |
+| [💅 Studio Ana Luz Beauty](https://github.com/EduSilva0201/AnaLuz-beauty) | Site com catálogo de serviços, solicitações de atendimento, inscrições em cursos e painel administrativo. Desenvolvido com Next.js, TypeScript e Supabase. |
+| [⚖️ Ariane Azevedo Advocacia](https://github.com/EduSilva0201/Ariane-Azevedo-adv) | Site de advocacia desenvolvido com Next.js e React. |
+| [👨‍💻 Portfólio pessoal](https://github.com/EduSilva0201/Meu-Portfolio) | Site responsivo que reúne minha experiência, habilidades e projetos, com filtros em JavaScript. |
+| [📚 Estudaí](https://github.com/EduSilva0201/controle-tarefas-estudo) | Organizador de tarefas de estudo com disciplinas, filtros de status, indicador de progresso e salvamento no navegador. |
+| [🧳 Viajô](https://github.com/EduSilva0201/viajo-2) | Página acadêmica para uma agência de turismo fictícia, com destinos brasileiros, mapa e formulário demonstrativo em HTML e CSS. |
+| [🎃 WICKED](https://github.com/EduSilva0201/wicked-halloween-bootstrap) | Site acadêmico sobre Halloween, cinema, livros e folclore que explora componentes do Bootstrap, como carrossel, acordeão, menu lateral e modal. |
 
 ## 🐍 Minhas contribuições
 
