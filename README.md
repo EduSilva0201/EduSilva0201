@@ -24,7 +24,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e tenho **5 anos de 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat-square)
 
-## 🚀 Projetos
+## 🚀 Projetos pessoais
 
 | Projeto | O que você encontra |
 | --- | --- |
@@ -32,10 +32,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** e tenho **5 anos de 
 | [🛍️ Mascavo Fitwear](https://github.com/EduSilva0201/mascavo-fitwear) | Loja virtual de moda fitness com variantes, sacola e painel administrativo. O backend local usa Cloudflare Workers e D1, com pagamentos e fretes em ambiente de testes. |
 | [💅 Studio Ana Luz Beauty](https://github.com/EduSilva0201/AnaLuz-beauty) | Site com catálogo de serviços, solicitações de atendimento, inscrições em cursos e painel administrativo. Desenvolvido com Next.js, TypeScript e Supabase. |
 | [⚖️ Ariane Azevedo Advocacia](https://github.com/EduSilva0201/Ariane-Azevedo-adv) | Site de advocacia desenvolvido com Next.js e React. |
-| [👨‍💻 Portfólio pessoal](https://github.com/EduSilva0201/Meu-Portfolio) | Site responsivo que reúne minha experiência, habilidades e projetos, com filtros em JavaScript. |
 | [📚 Estudaí](https://github.com/EduSilva0201/controle-tarefas-estudo) | Organizador de tarefas de estudo com disciplinas, filtros de status, indicador de progresso e salvamento no navegador. |
-| [🧳 Viajô](https://github.com/EduSilva0201/viajo-2) | Página acadêmica para uma agência de turismo fictícia, com destinos brasileiros, mapa e formulário demonstrativo em HTML e CSS. |
-| [🎃 WICKED](https://github.com/EduSilva0201/wicked-halloween-bootstrap) | Site acadêmico sobre Halloween, cinema, livros e folclore que explora componentes do Bootstrap, como carrossel, acordeão, menu lateral e modal. |
 
 ## 🐍 Minhas contribuições
 
